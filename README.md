@@ -1,7 +1,5 @@
 # Carbon Track
 
-<badge-placeholder>
-
 This repository is reserved for a carbon-tracking project. Source code, project scope and implementation details have not yet been committed.
 
 ## Project status
